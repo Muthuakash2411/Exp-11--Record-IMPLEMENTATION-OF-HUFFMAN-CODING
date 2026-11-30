@@ -27,7 +27,7 @@ To implement the Huffman Coding algorithm in Python to generate variable-length 
 ## Program 1: Get the Input String
 
 ```python
-input_string = "huffman coding"
+input_string = "MUTHUAKASH M"
 ```
 
 ## Program 2: Calculate Character Frequency
@@ -90,7 +90,7 @@ for char, code in huffman_codes.items():
 
 ## Output
 
-![alt text](image.png)
+![alt text](image-1.png)
 
 ## Result
 
